@@ -2,7 +2,7 @@
 
 Code for the CVAE/MNIST experiments in **"Modeling Diversity Decay in Synthetic Retraining"** by Juho Lee.
 
-**Status:** under review at the [Journal of Youth Impact](https://journaljyi.org).
+**Status:** accepted to the [Journal of Youth Impact](https://journaljyi.org).
 **Paper:** [project page](https://juholee10.github.io/publication/2026-diversity-decay) · [PDF (LaTeX version)](https://juholee10.github.io/files/DiversityDecayTex.pdf) · [PDF (Word version)](https://juholee10.github.io/files/DiversityDecayWord.pdf)
 
 ## About the paper
